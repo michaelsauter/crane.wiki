@@ -3,11 +3,14 @@ Crane can use [Unison](https://www.cis.upenn.edu/~bcpierce/unison/) to make Dock
 ## Installation
 
 ```
-brew install unison
+$ brew install unison
 ```
 At the moment, version 2.48.4 is required. Check with `unison -version`. Additionally, you will need [unox](https://github.com/hnsl/unox):
 ```
-pip install MacFSEvents
-curl -o /usr/local/bin/unison-fsmonitor -L https://raw.githubusercontent.com/hnsl/unox/master/unox.py
-chmod +x /usr/local/bin/unison-fsmonitor
+# This is dependency for unox
+$ pip install MacFSEvents
+
+# unox is unison-fsmonitor script for Mac
+$ curl -o /usr/local/bin/unison-fsmonitor -L https://raw.githubusercontent.com/hnsl/unox/master/unox.py
+$ chmod +x /usr/local/bin/unison-fsmonitor
 ```
