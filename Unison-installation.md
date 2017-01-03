@@ -14,3 +14,13 @@ $ pip install MacFSEvents
 $ curl -o /usr/local/bin/unison-fsmonitor -L https://raw.githubusercontent.com/hnsl/unox/master/unox.py
 $ chmod +x /usr/local/bin/unison-fsmonitor
 ```
+
+## Note
+
+On Linux or MacOSX, you might have to
+- Add in your `/etc/hosts` `<Docker IP> localhost`
+- Get the IP address of your docker host:
+
+```
+$ docker-machine ip MACHINE_NAME
+```
